@@ -1,0 +1,97 @@
+*{
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+  
+  .col {
+    flex: 1 1 calc(33.333% - 1rem);
+  }
+  
+  .card {
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.2s;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .cardImgContainer {
+    width: 100%;
+    height: 490px;
+    overflow: hidden;
+  }
+  
+  .cardImg {
+    width: 100%;          
+    max-height: 490px;   
+    object-fit: cover;    
+    border-radius: 4px;  
+  }
+  
+  
+  .cardBody {
+    padding: 1rem;
+  }
+  
+  .cardTitle {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: rgb(27, 27, 108);
+    margin-bottom: 0.5rem;
+  }
+  
+  .cardText {
+    color: rgb(82, 82, 82);
+    font-size: 0.9rem;
+    margin-bottom: 0.5rem;
+  }
+  
+  .cardDesc {
+    font-size: 0.85rem;
+    color: #555;
+  }
+  
+  .cardActions {
+    display: flex;
+    justify-content: right;
+    gap: 5px;
+    margin-top: 0.5rem;
+  }
+
+  .customBtn {
+    background-color: transparent;
+    border-radius: 10px;
+    color: #18458a; 
+    border: 2px solid #18458a; 
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    transition: all 0.3s;
+    cursor: pointer;
+}
+
+.customBtn:hover {
+    background-color: #183e7c; 
+    color: #fff; 
+}
+
+.pageTitle {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #0f2879;
+  text-align: center;
+  margin-bottom: 2rem;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.2);
+  letter-spacing: 1px;
+}
+
+
+
+
